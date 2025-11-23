@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Plate - Intelligent Dining</title>
+    <meta name="description" content="AI-powered biometric dining companion that matches restaurants to your body's needs">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Animated Background -->
+        <div class="animated-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">🍽️</div>
+                <h1>Nexus Plate</h1>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" data-view="scan">Biometric Scan</button>
+                <button class="nav-btn" data-view="results">Restaurants</button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Biometric Scan View -->
+            <div id="scan-view" class="view active">
+                <div class="scan-container glass-card">
+                    <div class="scan-header">
+                        <h2>Biometric Analysis</h2>
+                        <p>Let me understand your current state to find your perfect meal</p>
+                    </div>
+                    
+                    <div class="scan-visual">
+                        <div class="pulse-animation"></div>
+                        <div class="scan-circle">
+                            <div class="scan-inner"></div>
+                        </div>
+                    </div>
+                    
+                    <button id="start-scan" class="primary-btn scan-btn">
+                        <span class="btn-text">Start Biometric Scan</span>
+                        <div class="btn-loader"></div>
+                    </button>
+                    
+                    <div class="scan-stats">
+                        <div class="stat">
+                            <span class="stat-label">Stress Level</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill stress-fill" data-value="0"></div>
+                            </div>
+                            <span class="stat-value">0%</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Energy Level</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill energy-fill" data-value="0"></div>
+                            </div>
+                            <span class="stat-value">0%</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Mood Index</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill mood-fill" data-value="0"></div>
+                            </div>
+                            <span class="stat-value">Neutral</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results View -->
+            <div id="results-view" class="view">
+                <div class="results-container glass-card">
+                    <div class="results-header">
+                        <h2>Your Perfect Matches</h2>
+                        <p>Based on your biometric analysis</p>
+                    </div>
+                    <div class="results-grid" id="results-grid">
+                        <!-- Results will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/biometrics.js"></script>
+</body>
+</html>
